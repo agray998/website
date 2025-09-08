@@ -1,0 +1,10 @@
+body {
+    background-color: cornflowerblue;
+}
+
+h1 {
+    border: 2px solid crimson;
+    border-radius: 5px;
+    color: crimson;
+    text-align: center;
+}
